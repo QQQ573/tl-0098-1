@@ -1,0 +1,11 @@
+{
+  "engine": "cocos-creator-js",
+  "packages": "packages",
+  "name": "lifeguard-spot-difference",
+  "id": "f9a2b8c0-1234-5678-9abc-def012345678",
+  "version": "3.8.0",
+  "type": "2d",
+  "creator": {
+    "version": "3.8.0"
+  }
+}

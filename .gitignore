@@ -1,0 +1,34 @@
+# Cocos Creator 自动生成
+library/
+local/
+temp/
+build/
+profiles/
+native/
+
+# 日志文件
+logs/
+*.log
+
+# 编辑器临时文件
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 系统文件
+desktop.ini
+*.tmp
+*.bak

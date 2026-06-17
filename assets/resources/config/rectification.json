@@ -1,0 +1,238 @@
+{
+  "header": {
+    "title": "现场整改通知书",
+    "location": "开放水域营地",
+    "date": "2024年6月15日",
+    "inspector": "安全检查组"
+  },
+  "items": [
+    {
+      "hotspotId": "pool_001",
+      "problem": "深水分界线模糊",
+      "rectification": "立即重新施划深水分界线，使用反光材料制作醒目的深浅水标识，并在泳池周边增设多处水深提示牌。",
+      "responsible": "设施维护组",
+      "deadline": "24小时内完成"
+    },
+    {
+      "hotspotId": "pool_002",
+      "problem": "救生圈过期",
+      "rectification": "立即更换所有过期救生圈，采购符合国家标准的救生设备，并建立设备定期检验台账。",
+      "responsible": "物资采购组",
+      "deadline": "48小时内完成"
+    },
+    {
+      "hotspotId": "pool_003",
+      "problem": "入水台阶缺失防滑",
+      "rectification": "立即在入水台阶铺设防滑垫或进行防滑处理，设置防滑警示标识，并安排专人定时清理台阶积水。",
+      "responsible": "工程维修组",
+      "deadline": "24小时内完成"
+    },
+    {
+      "hotspotId": "pool_004",
+      "problem": "救生员缺岗",
+      "rectification": "立即调整救生员排班表，确保每个岗位24小时有人值守，严禁擅自离岗，建立岗位签到制度。",
+      "responsible": "人事管理组",
+      "deadline": "立即整改"
+    },
+    {
+      "hotspotId": "pool_005",
+      "problem": "急救箱缺失",
+      "rectification": "立即在指定位置配备标准急救箱，内含止血、消毒、包扎等急救用品，并安排专人定期检查补充。",
+      "responsible": "医疗保障组",
+      "deadline": "24小时内完成"
+    },
+    {
+      "hotspotId": "lake_001",
+      "problem": "禁止游泳标识缺失",
+      "rectification": "在湖边明显位置设置禁止游泳警示牌，采用图文并茂的形式，并安排巡逻人员加强劝阻。",
+      "responsible": "安全管理组",
+      "deadline": "24小时内完成"
+    },
+    {
+      "hotspotId": "lake_002",
+      "problem": "护栏破损",
+      "rectification": "立即对破损护栏进行维修更换，确保护栏高度不低于1.2米，间隔不大于11厘米，防止人员穿越。",
+      "responsible": "工程维修组",
+      "deadline": "48小时内完成"
+    },
+    {
+      "hotspotId": "lake_003",
+      "problem": "救生绳缺失",
+      "rectification": "立即在救生挂钩位置配备符合标准的救生绳索，长度不小于30米，并进行防水处理。",
+      "responsible": "物资采购组",
+      "deadline": "24小时内完成"
+    },
+    {
+      "hotspotId": "lake_004",
+      "problem": "巡逻人员不足",
+      "rectification": "增加湖区巡逻人员数量，制定合理的巡逻路线，确保每30分钟巡逻一次，并配备对讲机保持联络。",
+      "responsible": "人事管理组",
+      "deadline": "立即整改"
+    },
+    {
+      "hotspotId": "lake_005",
+      "problem": "应急照明故障",
+      "rectification": "立即修复损坏的应急照明灯，备用发电机定期试启动，确保停电时照明系统30秒内启动。",
+      "responsible": "工程维修组",
+      "deadline": "24小时内完成"
+    },
+    {
+      "hotspotId": "lake_006",
+      "problem": "水深标识错误",
+      "rectification": "立即对湖区水深进行全面测量，根据实际测量结果更新水深标识，确保数据准确无误。",
+      "responsible": "安全管理组",
+      "deadline": "48小时内完成"
+    },
+    {
+      "hotspotId": "beach_001",
+      "problem": "安全警示标识缺失",
+      "rectification": "在沙滩入口及沿岸设置安全警示标识牌，内容包括水深、暗流、潮汐等安全提示信息。",
+      "responsible": "安全管理组",
+      "deadline": "24小时内完成"
+    },
+    {
+      "hotspotId": "beach_002",
+      "problem": "瞭望塔无人值守",
+      "rectification": "制定瞭望塔24小时值班制度，配备望远镜、扩音器、对讲机等设备，确保及时发现险情。",
+      "responsible": "人事管理组",
+      "deadline": "立即整改"
+    },
+    {
+      "hotspotId": "beach_003",
+      "problem": "水下暗礁标识缺失",
+      "rectification": "在水下暗礁区域设置水面浮标和警示标识，使用红白相间的警示浮球明确标示危险范围。",
+      "responsible": "工程维修组",
+      "deadline": "48小时内完成"
+    },
+    {
+      "hotspotId": "beach_004",
+      "problem": "救生浮板不足",
+      "rectification": "按照最大客流量1:20的比例配备救生浮板，并进行定期浮力测试，确保救生设备充足有效。",
+      "responsible": "物资采购组",
+      "deadline": "48小时内完成"
+    },
+    {
+      "hotspotId": "beach_005",
+      "problem": "应急通道堵塞",
+      "rectification": "立即清理应急通道内的杂物，确保通道宽度不小于1.5米，并设置明显的应急通道标识。",
+      "responsible": "后勤管理组",
+      "deadline": "立即整改"
+    },
+    {
+      "hotspotId": "beach_006",
+      "problem": "洋流危险区未标识",
+      "rectification": "在离岸洋流危险区域设置明显的警示标识和隔离带，使用橙色浮球标示危险区域边界。",
+      "responsible": "安全管理组",
+      "deadline": "48小时内完成"
+    },
+    {
+      "hotspotId": "river_001",
+      "problem": "限速标识缺失",
+      "rectification": "在漂流河道入口、急流区、弯道前设置限速标识，明确规定漂流艇最高时速不超过5公里。",
+      "responsible": "安全管理组",
+      "deadline": "24小时内完成"
+    },
+    {
+      "hotspotId": "river_002",
+      "problem": "头盔过期",
+      "rectification": "立即更换所有过期安全头盔，采购符合安全标准的头盔，并建立头盔使用期限管理台账。",
+      "responsible": "物资采购组",
+      "deadline": "24小时内完成"
+    },
+    {
+      "hotspotId": "river_003",
+      "problem": "安全员配比不足",
+      "rectification": "按照每100米河道配备1名安全员的标准增配人员，重点在急流、弯道、落差处增设安全岗。",
+      "responsible": "人事管理组",
+      "deadline": "立即整改"
+    },
+    {
+      "hotspotId": "river_004",
+      "problem": "救生衣破损",
+      "rectification": "立即清理破损救生衣，按照游客最大承载量的120%配备合格救生衣，并进行定期检查。",
+      "responsible": "物资采购组",
+      "deadline": "24小时内完成"
+    },
+    {
+      "hotspotId": "river_005",
+      "problem": "紧急联络电话缺失",
+      "rectification": "在河道沿线每隔500米设置紧急联络电话标识牌，标明应急救援电话和位置编号。",
+      "responsible": "安全管理组",
+      "deadline": "24小时内完成"
+    },
+    {
+      "hotspotId": "river_006",
+      "problem": "激流区域防护不足",
+      "rectification": "在激流区域两侧岩壁加装缓冲防护垫，厚度不小于10厘米，确保漂流者安全。",
+      "responsible": "工程维修组",
+      "deadline": "48小时内完成"
+    },
+    {
+      "hotspotId": "river_007",
+      "problem": "应急演练记录缺失",
+      "rectification": "建立应急演练制度，每月至少组织一次应急救援演练，详细记录演练时间、内容、参与人员及评估结果。",
+      "responsible": "安全管理组",
+      "deadline": "72小时内完善"
+    },
+    {
+      "hotspotId": "final_001",
+      "problem": "安全出口标识缺失",
+      "rectification": "在各安全出口上方设置发光疏散指示标识，通道转角处增设方向指示牌，确保疏散路线清晰。",
+      "responsible": "工程维修组",
+      "deadline": "24小时内完成"
+    },
+    {
+      "hotspotId": "final_002",
+      "problem": "通道杂物堆积",
+      "rectification": "立即清理通道内所有杂物，建立通道巡查制度，严禁在疏散通道堆放任何物品。",
+      "responsible": "后勤管理组",
+      "deadline": "立即整改"
+    },
+    {
+      "hotspotId": "final_003",
+      "problem": "灭火器过期",
+      "rectification": "立即更换所有过期灭火器，按照场所类型和面积配备足够数量的灭火器材，并建立月检制度。",
+      "responsible": "安全管理组",
+      "deadline": "24小时内完成"
+    },
+    {
+      "hotspotId": "final_004",
+      "problem": "急救箱药品过期",
+      "rectification": "立即清理过期药品，补充急救物资，建立急救箱管理台账，安排专人每周检查药品有效期。",
+      "responsible": "医疗保障组",
+      "deadline": "24小时内完成"
+    },
+    {
+      "hotspotId": "final_005",
+      "problem": "监控盲区",
+      "rectification": "调整监控摄像头角度或增设摄像头，消除监控盲区，确保监控覆盖率达到100%。",
+      "responsible": "工程维修组",
+      "deadline": "48小时内完成"
+    },
+    {
+      "hotspotId": "final_006",
+      "problem": "救生员未持证",
+      "rectification": "立即调整无证救生员岗位，所有救生员必须持有国家认可的救生员资格证书方可上岗。",
+      "responsible": "人事管理组",
+      "deadline": "立即整改"
+    },
+    {
+      "hotspotId": "final_007",
+      "problem": "防滑垫缺失",
+      "rectification": "立即在湿滑区域铺设防滑垫，设置防滑警示标识，并安排专人定期清洁保持防滑效果。",
+      "responsible": "后勤管理组",
+      "deadline": "24小时内完成"
+    },
+    {
+      "hotspotId": "final_008",
+      "problem": "积水未清理",
+      "rectification": "立即清理地面积水，检查积水原因，采取防水措施，建立雨天积水快速清理机制。",
+      "responsible": "后勤管理组",
+      "deadline": "立即整改"
+    }
+  ],
+  "footer": {
+    "signature": "________________________\n安全检查组签字",
+    "remarks": "请各责任部门严格按照整改期限完成整改工作，整改完成后及时申请复查。对逾期未整改或整改不到位的部门，将按照相关规定严肃处理。安全无小事，责任大于天！"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "game": {
+    "orientation": "landscape",
+    "screen_width": 1920,
+    "screen_height": 1080,
+    "frame_rate": 60,
+    "wechatgame_subpackages": false,
+    "wechatgame_premium": false
+  },
+  "physics": {
+    "use_physics": false,
+    "use_builtin": true,
+    "gravity": {
+      "x": 0,
+      "y": -320
+    },
+    "allow_sleep": true,
+    "fixed_timestep": 16,
+    "max_sub_steps": 2,
+    "use_fixed_time": false
+  },
+  "render-pipeline": {
+    "use-deferred": false,
+    "use-shadow": false,
+    "pipeline": "builtin-forward"
+  },
+  "assets": {
+    "preloadBundlesInternal": [
+      "resources"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "lifeguard-spot-difference",
+  "version": "1.0.0",
+  "description": "开放水域营地救生员考核找茬游戏 - Cocos Creator 3.x",
+  "creator": {
+    "version": "3.8.0"
+  },
+  "scripts": {
+    "build-web": "cocos build --platform web-mobile",
+    "build-web-desktop": "cocos build --platform web-desktop",
+    "compile": "cocos compile --platform web-mobile"
+  },
+  "dependencies": {
+    "cocos": "^3.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "typescript": "^4.9.5"
+  }
+}
